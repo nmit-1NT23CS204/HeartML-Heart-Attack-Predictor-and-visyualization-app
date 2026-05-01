@@ -1,0 +1,104 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(to right, #ffdde1, #ee9ca7);
+    text-align: center;
+    padding: 40px;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    max-width: 700px;
+    margin: auto;
+}
+
+h1 {
+    color: #e60026;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    font-size: 14px;
+    width: 100%;
+}
+
+button {
+    background: #e60026;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #ff3355;
+}
+
+.result {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Charts layout & sizing fixes */
+.charts-section {
+    text-align: left;
+}
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    align-items: start;
+}
+.chart-container {
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.04);
+    min-height: 180px;
+}
+.risk-gauge {
+    position: relative;
+    height: 220px;
+    width: 220px;
+    margin: 0 auto;
+}
+.risk-gauge canvas {
+    height: 100% !important;
+    width: 100% !important;
+}
+.gauge-percentage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 20px;
+    font-weight: 700;
+    color: #333;
+}
+.chart-canvas {
+    height: 180px;
+}
+.chart-canvas canvas {
+    height: 100% !important;
+    width: 100% !important;
+}
+
+.features-list {
+    text-align: left;
+    max-height: 220px;
+    overflow: auto;
+}
